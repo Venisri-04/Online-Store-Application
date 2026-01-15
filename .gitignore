@@ -1,0 +1,42 @@
+# =========================
+# IDE / Workspace files
+# =========================
+.metadata/
+**/.metadata/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# =========================
+# Build output
+# =========================
+target/
+bin/
+out/
+build/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / secrets
+# =========================
+*.env
+application-local.properties
